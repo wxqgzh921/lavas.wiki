@@ -1,1 +1,1 @@
-Welcome to the lavas wiki!
+1、lavas默认启动express作为开发服务器
